@@ -17,7 +17,7 @@ workspace = true
 ynotes-core = { path = "../ynotes-core" }
 # Pin the major: rmcp breaks its Rust API at majors (a v3 is expected for the
 # 2026-07-28 spec revision); Cargo.lock makes upgrades deliberate.
-rmcp = { version = "2", features = ["transport-io"] }
+rmcp = { version = "3", features = ["transport-io"] }
 tokio = { version = "1", features = ["rt", "macros"] }
 serde.workspace = true
 serde_json.workspace = true
